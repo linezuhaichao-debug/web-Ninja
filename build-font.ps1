@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
-  $characters = Get-Content -Encoding utf8 -Raw -LiteralPath ui.js,game.js,index.html
+  $characters = Get-Content -Encoding utf8 -Raw -LiteralPath ui.js,game.js,battle.js,battleUI.js,battleView.js,index.html
   $text = [System.IO.Path]::GetTempFileName()
   $font = [System.IO.Path]::GetTempFileName()
   Set-Content -LiteralPath $text -Value $characters -Encoding utf8
